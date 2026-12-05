@@ -1,6 +1,7 @@
 {
   "domain": "virtual_devices",
   "name": "Virtual Devices",
+  "categories": ["diy_makers", "helpers"],
   "codeowners": ["@ha-china"],
   "config_flow": true,
   "dependencies": [],
